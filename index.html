@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>H4N STORE MURAH</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #FFFFFF; /* Putih untuk background */
+            color: #000000; /* Hitam untuk semua teks utama */
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        h1 {
+            color: #FF0000; /* Merah untuk judul utama */
+            font-size: 2.5em;
+            margin: 0 0 10px 0;
+            text-shadow: 1px 1px 2px #000000; /* Efek keren */
+        }
+        .bio {
+            background-color: #FFFFFF;
+            border: 3px solid #FF0000;
+            padding: 20px;
+            border-radius: 15px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 12px rgba(255,0,0,0.1); /* Shadow merah halus */
+        }
+        h2 {
+            color: #FF0000; /* Merah untuk subjudul */
+            font-size: 1.8em;
+            margin-bottom: 10px;
+        }
+        h3 {
+            color: #000000; /* Hitam untuk sub-subjudul */
+            font-size: 1.3em;
+            margin: 15px 0 10px 0;
+        }
+        .button {
+            background-color: #FF0000; /* Merah untuk tombol */
+            color: #FFFFFF; /* Putih untuk teks tombol (termasuk Gabung Channel) */
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.2em;
+            border-radius: 8px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            margin: 10px;
+            transition: background-color 0.3s ease; /* Animasi hover */
+            box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+        }
+        .button:hover {
+            background-color: #CC0000; /* Merah gelap saat hover */
+            transform: translateY(-2px); /* Efek angkat sedikit */
+        }
+        .menu {
+            display: none; /* Sembunyikan awalnya */
+            background: linear-gradient(to bottom, #FFFFFF, #F8F8F8); /* Gradient putih ke abu muda untuk keren */
+            border: 2px solid #FF0000;
+            padding: 25px;
+            border-radius: 15px;
+            margin-top: 20px;
+            animation: fadeIn 0.5s ease-in-out; /* Animasi muncul */
+            box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        /* Styling List Keren (Dengan Bullet '-') */
+        .menu-section {
+            background-color: #FFFFFF;
+            border: 1px solid #FF0000;
+            border-radius: 10px;
+            padding: 15px;
+            margin: 15px 0;
+            box-shadow: 0 2px 6px rgba(255,0,0,0.05); /* Shadow merah tipis */
+            text-align: left;
+        }
+        .menu-section h3 {
+            text-align: center;
+            margin-bottom: 10px;
+        }
+        .menu ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .menu li {
+            margin: 12px 0;
+            color: #000000; /* Hitam pekat */
+            padding-left: 20px;
+            position: relative;
+            font-size: 1.1em; /* Sedikit lebih besar untuk keren */
+        }
+        .menu li::before {
+            content: '- '; /* Bullet sederhana: '-' (ganti dari 🔴) */
+            position: absolute;
+            left: 0;
+            font-size: 1.2em;
+            color: #000000; /* Hitam untuk konsisten */
+            font-weight: bold;
+        }
+        .payment {
+            background-color: #F0F0F0; /* Abu muda untuk kontras */
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            border-left: 4px solid #FF0000; /* Garis merah kiri untuk aksen */
+        }
+        .link {
+            color: #FF0000;
+            text-decoration: none;
+        }
+        .link:hover {
+            text-decoration: underline;
+        }
+        /* Footer Sederhana (Tanpa Logo) */
+        .footer {
+            margin-top: 30px;
+            padding: 15px;
+            background-color: #000000; /* Hitam untuk footer */
+            color: #FFFFFF;
+            border-radius: 10px;
+        }
+        .footer a {
+            color: #FF0000;
+            text-decoration: none;
+        }
+        .footer a:hover {
+            text-decoration: underline;
+        }
+        @media (max-width: 600px) {
+            h1 { font-size: 2em; }
+            .button { font-size: 1em; padding: 12px 20px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Tampilan 1: Bio Utama (Tanpa Logo Minecraft) -->
+        <div class="bio">
+            <h1>H4N STORE MURAH</h1>
+            <p><strong>SELL | EMOTE, FOTOSHOOT</strong></p>
+            <p style="color: #000000;">(Klik untuk lihat menu lengkap)</p>
+            <button class="button" onclick="toggleMenu()">📋 LIHAT MENU</button>
+            <br>
+            <a href="https://whatsapp.com/channel/0029VbBGRExA89MpbiErxL05" class="button" target="_blank">Gabung Channel</a>
+        </div>
+
+        <!-- Tampilan 2: Menu Lengkap dengan List Keren (Bullet '-') -->
+        <div id="menuSection" class="menu">
+            <div class="menu-section">
+                <h2 style="text-align: center;">🌟 EMOTE</h2>
+                <ul>
+                    <li>1K = 1 EMOTE</li>
+                    <li>5K = 1 EMOTE CSTM</li>
+                </ul>
+            </div>
+
+            <div class="menu-section">
+                <h2 style="text-align: center;">📸 FOTOSHOOT</h2>
+                <h3>FOTO SOLO</h3>
+                <ul>
+                    <li>1K = 2 FOTO</li>
+                    <li>5K = 10 FOTO</li>
+                    <li>DST... (Hubungi admin untuk lebih banyak)</li>
+                </ul>
+
+                <h3>FOTO DUO</h3>
+                <ul>
+                    <li>1K = 2 FOTO</li>
+                    <li>5K = 10 FOTO</li>
+                    <li>DST... (Hubungi admin untuk lebih banyak)</li>
+                </ul>
+            </div>
+
+            <div class="menu-section">
+                <h2 style="text-align: center;">💄 REQ COSMETIC</h2>
+                <p style="text-align: center; font-weight: bold; color: #000000;"><strong>SOLO | DUO</strong></p>
+                <ul>
+                    <li>1K = 1 FOTO</li>
+                    <li>5K = 5 FOTO</li>
+                    <li>DST... (Hubungi admin untuk lebih banyak)</li>
+                </ul>
+            </div>
+
+            <div class="payment">
+                <h3 style="color: #000000;">💳 PEMBAYARAN</h3>
+                <ul>
+                    <li>DANA tersedia</li>
+                    <li>QRIS belum tersedia</li>
+                </ul>
+            </div>
+
+            <p style="color: #000000; font-size: 1.2em;"><strong>TRIMAKASIH!</strong></p>
+            <p style="color: #000000;">Semoga rezeki lancar untuk yang belanja.</p>
+            <a href="https://whatsapp.com/channel/0029VbBGRExA89MpbiErxL05" class="button" target="_blank">Hubungi Admin</a>
+        </div>
+
+        <!-- Footer Sederhana (Tanpa Logo) -->
+        <div class="footer">
+            <p style="margin: 0;">© 2023 H4N STORE MURAH | Link Channel: <a href="https://whatsapp.com/channel/0029VbBGRExA89MpbiErxL05" target="_blank">Klik Di Sini</a></p>
+        </div>
+    </div>
+
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('menuSection');
+            if (menu.style.display === 'none' || menu.style.display === '') {
+                menu.style.display = 'block';
+            } else {
+                menu.style.display = 'none';
+            }
+        }
+    </script>
+</body>
+</html>
